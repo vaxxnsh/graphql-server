@@ -2,7 +2,7 @@ import { ApolloServer, BaseContext } from '@apollo/server';
 import { expressMiddleware } from '@as-integrations/express5';
 import express from 'express';
 import cors from 'cors';
-import { graphServer } from './graphql.js';
+import { graphServer } from './graphql/graphql.js';
 
 
 const PORT = Number(process.env.PORT) || 8000;
